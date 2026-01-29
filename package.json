@@ -1,0 +1,18 @@
+{
+  "name": "libread-readest-extension",
+  "version": "1.0.0",
+  "description": "LibRead.com source extension for Readest",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "readest",
+    "libread",
+    "ereader",
+    "extension",
+    "novel"
+  ],
+  "author": "TheOneBestAgent",
+  "license": "MIT"
+}

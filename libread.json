@@ -1,0 +1,52 @@
+{
+    "id": "libread-com",
+    "name": "LibRead.com",
+    "version": "1.0.0",
+    "description": "Source for libread.com novels - beautiful, functional web-based ereader content",
+    "author": "TheOneBestAgent",
+    "language": "en",
+    "url": "https://libread.com",
+    "icon": "https://libread.com/favicon.ico",
+    "searchUrl": "https://libread.com/search?q={query}",
+    "novelUrl": "https://libread.com/novel/{novelId}",
+    "supportsSearch": true,
+    "supportsLatest": true,
+    "supportsPopular": true,
+    "supportsCompleted": true,
+    "supportsGenre": true,
+    "api": {
+        "type": "http",
+        "baseUrl": "https://libread.com",
+        "chapterListEndpoint": "/api/chapterlist.php",
+        "chapterEndpoint": "/api/chapter.php",
+        "requiresAuth": false
+    },
+    "filters": [
+        {
+            "id": "genre",
+            "name": "Genre",
+            "type": "select",
+            "options": [
+                { "value": "all", "label": "All" },
+                { "value": "fantasy", "label": "Fantasy" },
+                { "value": "action", "label": "Action" },
+                { "value": "romance", "label": "Romance" },
+                { "value": "sci-fi", "label": "Sci-Fi" },
+                { "value": "xuanhuan", "label": "Xuanhuan" },
+                { "value": "xianxia", "label": "Xianxia" },
+                { "value": "history", "label": "History" },
+                { "value": "urban", "label": "Urban" }
+            ]
+        },
+        {
+            "id": "status",
+            "name": "Status",
+            "type": "select",
+            "options": [
+                { "value": "all", "label": "All" },
+                { "value": "ongoing", "label": "Ongoing" },
+                { "value": "completed", "label": "Completed" }
+            ]
+        }
+    ]
+}
